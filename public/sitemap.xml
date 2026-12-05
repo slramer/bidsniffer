@@ -1,55 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bidsniffer.com/</loc></url>
-  <url><loc>https://bidsniffer.com/bids/co/concrete/2026-11-10/wastewater-reclamation-facility-improvements-for-digester-covers-mixer-polymer-building-an-285554/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/concrete/2026-11-17/west-side-improvements-bus-stops-package-2-324281/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/concrete/2026-11-24/concrete-improvements-city-wide-curb-ramps-and-sidewalk-phase-1-cdbg-325471/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-12/38th-west-improvements-324411/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-17/on-call-construction-manager-312117/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-18/economic-development-partner-299771/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-18/police-uniforms-320872/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-24/site-improvements-donna-aliff-pet-shelter-325468/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-24/structure-debris-removal-pueblo-mountain-park-325540/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-12-02/permanent-panel-of-arbitrators-328254/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/general/2026-12-03/cm-gc-anderson-pool-replacement-328182/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/hvac/2026-11-10/replacement-of-johnson-controls-actuator-valves-at-wrf-rebid-323000/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/co/hvac/2026-11-17/remodel-fire-station-5-312120/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/concrete/2026-11-10/wastewater-reclamation-facility-improvements-for-digester-covers-mixer-polymer-building-an-285554/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/concrete/2026-11-17/west-side-improvements-bus-stops-package-2-324281/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/concrete/2026-11-24/concrete-improvements-city-wide-curb-ramps-and-sidewalk-phase-1-cdbg-325471/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/electrical/2026-11-09/lighting-upgrades-at-denver-union-station-and-civic-center-parking-garage-321916/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-02/group-35-fixed-route-bus-service-3-5-sbe-goal-312246/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-04/brand-reputation-campaign-323177/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-12/38th-west-improvements-324411/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-12/alternatives-analysis-and-environmental-planning-for-new-bus-facility-10-sbe-goal-303516/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-17/on-call-construction-manager-312117/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-17/rtd-s-print-shop-production-printers-322777/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-18/economic-development-partner-299771/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-18/police-uniforms-320872/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-24/site-improvements-donna-aliff-pet-shelter-325468/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-24/structure-debris-removal-pueblo-mountain-park-325540/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-11-25/five-5-riding-sweeper-scrubber-floor-cleaners-326482/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-12-02/on-call-painting-contractor-303876/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-12-02/permanent-panel-of-arbitrators-328254/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/general/2026-12-03/cm-gc-anderson-pool-replacement-328182/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/hvac/2026-11-10/replacement-of-johnson-controls-actuator-valves-at-wrf-rebid-323000/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/co/hvac/2026-11-17/remodel-fire-station-5-312120/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/</loc></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/</loc></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2025-02-28/request-for-quote-material-hauling-159/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2025-02-28/request-for-quote-material-hauling-159/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-10-09/csu-spur-hydro-stormwater-pump-station-0000439841/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-10-21/administrative-parking-lot-repairs-2720528492/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-10-29/rfp-libraries-shade-structure-cm-gc-202686499/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-10-29/rfp-libraries-shade-structure-cm-gc-202686499/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-02/2027-asphalt-overlay-and-full-depth-reclamation-project-0000442194/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-02/2027-curb-gutter-and-sidewalk-0000442213/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-02/2027-town-facility-parking-lot-improvements-0000442235/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-04/safe-routes-to-schools-trail-system-and-pedestrian-bridge-installation-0000442642/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-05/cr17-43-50-bridge-replacement-project-0000442806/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-09/vine-bridge-replacement-0000442557/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-13/runway-8-26-and-taxiway-z-pavement-rehabilitation-0000442927/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-17/region-2-sh-115-culvert-repairs-444234774073/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-17/rfq-w-38th-ave-multimodal-improvements-design-202686685/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-17/rfq-w-38th-ave-multimodal-improvements-design-202686685/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-18/2027-bridge-maintenance-0000443911/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-18/2a-griffin-ave-road-recon-and-watermain-replacement-0000438804/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-19/arikaree-river-bridge-replacement-project-444241736226/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-19/construction-of-eastonville-road-corridor-motley-road-to-londonderry-drive-0000444112/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-20/bid-166-26-emergency-storm-sewer-replacement-wpa-channel-0000444203/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-24/emergency-services-facility-curb-stop-water-valve-replacement-444246833222/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-11-25/replacement-of-bridge-no-lr63-4-7-44h-pn-enc000325-0000444632/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-04/23rd-avenue-stormwater-design-city-of-evans/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/23rd-avenue-stormwater-design-city-of-evans/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-fbr-0502-102-27391-bridge-rehabilitation-on-us-50-from-mp-132-136-5/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-nhpp-0243-094-25094-roadway-widening-and-other-improvements-on-us-24-from-mp-317-8-32/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-nhpp-026a-005-25673-roadway-resurfacing-and-other-improvements-on-sh-26-west-alameda-/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-nhpp-2854-156-25509-stone-matrix-asphalt-resurfacing-us-285-along-with-ada-ramp-impro/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-sta-008a-011-27341-roadway-resurfacing-guardrail-and-ada-curb-ramp-improvements-on-sh/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-sta-0142-052-17217-hot-mix-asphalt-roadway-resurfacing-on-sh-14-from-mp-218-1-225-20/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-sta-022a-001-c27338-hot-mix-asphalt-roadway-resurfacing-on-sh-22-from-mp-0-2-5/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-str-0091-047-26682-roadway-resurfacing-and-other-improvements-on-co-9c-from-mp-64-67-/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-str-012a-057-27299-hot-mix-asphalt-roadway-resurfacing-and-other-improvements-on-co-1/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-str-114a-017-27339-hot-mix-asphalt-roadway-resurfacing-rumble-strips-and-other-improv/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-str-1151-044-26863-culvert-repairs-on-sh-115-at-mp-6-93/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-str-135a-029-27560-roadway-resurfacing-rumble-strips-bridge-deck-repairs-and-other-im/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/concrete/2026-12-05/cdot-stu-083a-049-26885-adding-a-roundabout-at-the-intersection-of-co-83-and-stagecoach-ro/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/electrical/</loc></url>
   <url><loc>https://bidsniffer.com/bids/colorado/electrical/2026-11-06/bradley-riverbend-power-transformer-and-switchgear-design-and-engineering-0000442791/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/electrical/2026-11-12/la-alma-lincoln-improvements-202686679/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/electrical/2026-11-12/la-alma-lincoln-improvements-202686679/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/electrical/2026-11-17/electrical-work-for-low-head-pump-station-0000443886/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/electrical/2026-11-19/on-call-electrical-service-support-for-water-and-sewer-0000444163/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/electrical/2026-11-30/region-1-on-call-traffic-electrical-maintenance-services-444252289355/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/electrical/2026-12-05/cdot-tems-101-2027-the-colorado-department-of-transportation-cdot-is-soliciting-bids-for-p/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/</loc></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2024-09-23/harvest-grass-hay-on-county-owned-property-120/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-07-06/contract-for-services-driver-s-education-graduated-driver-s-license-program-108/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2024-09-23/harvest-grass-hay-on-county-owned-property-120/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-07-06/contract-for-services-driver-s-education-graduated-driver-s-license-program-108/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-07-16/z-jela-325250-335621-2708716892/</loc><lastmod>2026-08-15</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-08-15/sema-construction-inc/</loc><lastmod>2026-08-15</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-13/rfp-26-002-summer-2027-facility-improvements-multiple-locations-0000440039/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-20/rodeo-production-and-stock-contractor-services-170/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-20/rodeo-production-and-stock-contractor-services-170/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-21/rfq-civil-engineering-on-call-services-0000440953/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-23/y-jela-325250-335621-rehabilitate-cemetery-2720766662/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-23/z-request-for-proposal-efmo-224159-318539-rehabilit-2720749577/</loc><lastmod>2026-11-30</lastmod></url>
@@ -57,7 +76,6 @@
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-26/core-city-phase-i-waterline-replacement-0000441597/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-27/professional-services-0000441751/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-29/2027-raw-waterline-inspection-project-city-of-cortez-0000441947/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-29/christman-field-taxiway-and-hangar-repave-0000442108/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-31/contractor-name/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-10-31/jones-commercial-fencing/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-02/2027-slurry-seal-0000442234/</loc><lastmod>2026-11-30</lastmod></url>
@@ -68,14 +86,11 @@
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-03/y-mora-adm-new-camp-muir-guide-bldgs-2721756317/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-04/casr-202685922-clean-energy-group-purchase-program-0000442054/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-04/city-of-fort-collins-water-resource-engineering-services-0000440588/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-04/radiant-heating-panel-replacement-2721870812/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-04/water-system-assessment-and-water-system-master-plan-update-0000442613/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-05/cpw-on-call-water-resource-engineering-services-444221179054/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-05/design-services-for-water-pump-station-0000442770/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-05/old-clay-interceptor-replacement-project-0000442725/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-06/coal-creek-channel-restoration-and-flood-control-0000442180/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-06/corbett-sanitary-sewer-replacement-0000442910/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-06/hawk-ridge-manhole-rehabilitation-project-0000442959/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-06/lead-service-lines-replacement-project-federally-funded-0000442921/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-06/north-clear-creek-water-treatment-plant-collection-system-optimization-0000442977/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-06/rfp-adaptive-reuse-feasibility-and-concept-design-100-s-main-street-0000442939/</loc><lastmod>2026-11-30</lastmod></url>
@@ -92,8 +107,8 @@
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-10/rfp-fy26-015-non-potable-pump-station-rehabilitation-design-0000443275/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-10/sources-sought-smart-t-power-project-2722505252/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-10/us36-wildlife-crossings-30-engineering-design-project-444230872353/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-13/ctf-ctcf-interior-medline-and-pharmacy-ifb1-tbd-cms211958-ifb1-cbaa-2027000052-1/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-13/ctf-drdc-hail-storm-5-30-24-ifb1-tbd-cms212021-ifb1-cbaa-2027000050-1/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-13/ctf-ctcf-interior-medline-and-pharmacy-ifb1-tbd-cms211958-ifb1-cbaa-2027000052-1/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-13/ctf-drdc-hail-storm-5-30-24-ifb1-tbd-cms212021-ifb1-cbaa-2027000050-1/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-13/native-aquatic-species-facility-heater-replacement-and-install-444234845265/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-13/region-2-us-24-lane-widening-444234765728/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-16/2027-guardrail-repair-project-0000443179/</loc><lastmod>2026-11-30</lastmod></url>
@@ -114,15 +129,13 @@
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-18/estes-park-museum-gallery-remodel-0000443941/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-18/holbrook-park-playground-improvements-2026-0000443928/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-18/minor-home-repair-program-0000444023/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-19/afb-new-shelter-replacement-project-kenosha-ifb1-rfaa-2027000051-6/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-19/afb-new-shelter-replacement-project-kenosha-ifb1-rfaa-2027000051-6/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-19/beidleman-environmental-center-renovations-0000444095/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-19/medical-clinic-service-project-444241736233/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/2026-wcu-pinnacles-domestic-hot-water-replacement-0000444256/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/horse-stall-cleaning-and-disinfection-services-308/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/pkaa-double-dick-underground-mine-fire-mitigation-project-ifb1-pkaa-2027000055-1/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/horse-stall-cleaning-and-disinfection-services-308/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/pkaa-double-dick-underground-mine-fire-mitigation-project-ifb1-pkaa-2027000055-1/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/region-1-sh-8-resurfacing-444243243406/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/region-3-sh-135-resurfacing-444243189413/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-20/y-mcgee-creek-natural-scenic-recreation-area-nsra-improvements-2724039077/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-23/lowline-area-burned-fence-construction-project-2724365222/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-23/mary-s-pond-outlet-works-0000444432/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-24/animal-control-replacement-of-the-hanging-unit-heater-444245456636/</loc><lastmod>2026-11-30</lastmod></url>
@@ -136,29 +149,29 @@
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-25/replace-visitor-center-windows-lava-beds-n-m-2725106762/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-30/afb-2752-con2545-dt-music-rooms-renovations-444252033153/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-30/bus-stop-improvements-for-route-12-0000444851/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-30/construction-and-deconstruction-materials-management-policy/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-30/engineering-services-ruedi-hydroelectric-facility-second-turbine-design-and-pre-0000443956/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-30/facility-redevelopment-clinical-services-consolidation-and-community-health-campus-0000444873/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/general/2026-11-30/restroom-renovation-0000444864/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-02/ncc-wtp-collection-system-optimization-rfp-faaa-2027000097-3/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-04/49th-street-pre-design-studies-city-of-evans/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-04/annual-biosolids-removal-and-disposal-city-of-evans/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-04/annual-security-services-city-of-evans/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-04/water-master-plan-city-of-evans/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-02/ncc-wtp-collection-system-optimization-rfp-faaa-2027000097-3/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-05/49th-street-pre-design-studies-city-of-evans/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-05/annual-biosolids-removal-and-disposal-city-of-evans/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-05/annual-security-services-city-of-evans/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-05/cdot-fsa-0504-915-27203-vru-intersection-improvements-at-us-50b-and-hudson-avenue-bonforte/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-05/cdot-she-r100-418-26318-signal-upgrades-and-intersection-improvements-on-us-287-at-the-cha/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-05/cdot-sta-r100-436-27175-double-armed-gantry-removals-and-sign-panel-installation-improveme/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/general/2026-12-05/water-master-plan-city-of-evans/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/hvac/</loc></url>
   <url><loc>https://bidsniffer.com/bids/colorado/hvac/2026-10-14/staged-system-upgrade-of-the-current-hvac-system-444196018422/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/hvac/2026-10-29/mechanical-service-and-preventive-maintenance-0000440322/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/hvac/2026-11-09/boiler-replacement-projects-2-locations-0000443128/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/hvac/2026-11-16/transmission-building-hvac-replacement-0000443738/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/hvac/2026-11-17/hvac-air-filter-replacement-and-coil-cleaning-0000443425/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/hvac/2026-11-24/engineering-services-hvac-modernization-0000444506/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/roofing/</loc></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/roofing/2026-11-06/pueblo-city-county-library-roof-recover-rawlings-0000442956/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/roofing/2026-11-12/2027-bond-roof-replacements-0000443184/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/roofing/2026-11-12/community-center-flat-roof-replacement-0000443429/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/roofing/2026-11-19/on-call-roofing-services-0000444110/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://bidsniffer.com/bids/colorado/roofing/2026-11-25/waste-water-plant-flat-roof-replacement-0000444681/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://bidsniffer.com/bids/colorado/roofing/2026-12-03/ctf-ccf-s-tower-c-roof-repair-dq-tbd-cms212356-dq1-caaa-2027000206-1/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://bidsniffer.com/bids/colorado/roofing/2026-12-03/ctf-ccf-s-tower-c-roof-repair-dq-tbd-cms212356-dq1-caaa-2027000206-1/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://bidsniffer.com/contractors/profile</loc></url>
   <url><loc>https://bidsniffer.com/main/</loc></url>
   <url><loc>https://bidsniffer.com/opportunities/</loc></url>
